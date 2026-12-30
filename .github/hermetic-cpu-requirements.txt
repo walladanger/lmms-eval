@@ -101,7 +101,7 @@ pre-commit==4.6.2
 propcache==0.5.2
 protobuf==6.33.6
 psutil==7.2.2
-pyarrow==25.0.1
+pyarrow==26.0.1
 pybind11==3.1.0
 pycocoevalcap==1.2
 pycocotools==2.0.11
